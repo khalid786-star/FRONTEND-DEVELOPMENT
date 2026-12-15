@@ -4,9 +4,9 @@ Structured practice space covering core frontend building blocks alongside moder
 
 ## Current Contents
 
-- `HTML/` — 26 topic folders populated with starter and form/table/list/semantic examples (`HTML/HTML-Forms/course-enquiry.html` preserved).
-- `CSS/` — 14 topic folders populated with selectors, box model, background, font/text, border, and positioning examples (`CSS/External-CSS/profile-card.*` preserved).
-- `JavaScript/` — 20 topic folders populated with functions, arrays, objects, sorting/searching, and DOM examples (`JavaScript/Arrays/student-marks.js` preserved).
+- `HTML/` — Diploma practicals (`HelloWorld.html`, `BasicHTMLTags.html`, `AnchorTag.html`, `Lists.html`, `Tables.html`, `Forms.html`) plus preserved `HTML/HTML-Forms/course-enquiry.html`.
+- `CSS/` — Diploma practicals (`TextColor.html`, `BackgroundColor.html`, `Borders.html`, `SimpleBox.html`, `SelectorsDemo.html`) plus preserved `CSS/External-CSS/profile-card.html` & `profile-card.css`.
+- `JavaScript/` — Diploma practicals (`HelloWorld.html`, `Addition.html`, `EvenOrOdd.html`, `Factorial.html`, `BasicFunctions.html`) plus preserved `JavaScript/Arrays/student-marks.js`.
 - `TypeScript/student-score.ts` — Existing `StudentScore` interface and pass-status helper function (preserved untouched).
 - `Next.js/` & `React.Js/` — Existing framework folders preserved untouched.
 
@@ -20,4 +20,4 @@ Structured practice space covering core frontend building blocks alongside moder
 
 ## Notes
 
-- All `HTML/`, `CSS/`, and `JavaScript/` topic subfolders contain standalone diploma-level examples, while existing `TypeScript/`, `React.Js/`, and `Next.js/` folders remain untouched in their original state.
+- Simple Diploma CSE practical files live directly inside `HTML/`, `CSS/`, and `JavaScript/`, while existing topic folders plus `TypeScript/`, `React.Js/`, and `Next.js/` remain untouched in their original state.
