@@ -1,6 +1,6 @@
 ﻿# Frontend Development Practicals
 
-A structured Diploma CSE frontend practice repository focused on core webpage structure, styling, and interactive JavaScript programs.
+A structured Diploma CSE frontend practice repository organized across existing topic folders for markup, styling, and JavaScript.
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -15,33 +15,25 @@ A structured Diploma CSE frontend practice repository focused on core webpage st
 
 ## Topics & Subtopics
 
-**HTML**
-- Hello World (`HTML/HelloWorld.html`)
-- Basic HTML Tags (`HTML/BasicHTMLTags.html`)
-- Links (`HTML/AnchorTag.html`)
-- Lists (`HTML/Lists.html`)
-- Tables (`HTML/Tables.html`)
-- Forms (`HTML/Forms.html`, `HTML/HTML-Forms/course-enquiry.html`)
+**HTML** (`HTML/`)
+- Basics & Formatting: `HTML/HelloWorld.html`, `Basic-HTML-Tags/`, `Headings/`, `Text-Formatting/`, `Physical-and-Logical-Formatting/`, `Character-Entities/`
+- Links, Images & Frames: `Anchor-Tag/`, `Hyperlinks/`, `Image-Tag/`, `IFrame/`, `Frames-and-Frameset/`, `NoFrame/`, `Object-Tag/`, `Marquee-Tag/`
+- Lists & Tables: `Ordered-Lists/`, `Unordered-Lists/`, `Description-Lists/`, `Menu-Lists/`, `HTML-Tables/`, `Table-Rows-Headings-and-Cells/`, `Table-Sections/`
+- Forms: `HTML-Forms/`, `Input-Elements/`, `Button-and-Label/`, `Select-and-Options/`, `Textarea/`, `Legend/`
 
-**CSS**
-- Text Color (`CSS/TextColor.html`)
-- Background Color (`CSS/BackgroundColor.html`)
-- Borders (`CSS/Borders.html`)
-- Box Model (`CSS/SimpleBox.html`)
-- Selectors (`CSS/SelectorsDemo.html`)
-- External CSS (`CSS/External-CSS/profile-card.html`)
+**CSS** (`CSS/`)
+- Linking & Stylesheets: `Inline-CSS/`, `Internal-CSS/`, `External-CSS/`, `CSS-Linking/`
+- Selectors & Colors: `Class-Selectors/`, `ID-Selectors/`, `Color-Properties/`, `Background-Properties/`, `Border-Properties/`
+- Box Model & Positioning: `Box-Properties/`, `Margin/`, `Padding/`, `Element-Positioning/`, `Position-Properties/`
 
-**JavaScript**
-- Hello World (`JavaScript/HelloWorld.html`)
-- Addition (`JavaScript/Addition.html`)
-- Even or Odd (`JavaScript/EvenOrOdd.html`)
-- Factorial (`JavaScript/Factorial.html`)
-- Functions (`JavaScript/BasicFunctions.html`)
-- Arrays (`JavaScript/Arrays/student-marks.js`)
+**JavaScript** (`JavaScript/`)
+- Fundamentals & Programs: `Adding-JavaScript-to-HTML/`, `JavaScript/Addition.html`, `JavaScript/EvenOrOdd.html`, `JavaScript/Factorial.html`, `Global-Functions/`
+- Functions & Arrays: `JavaScript-Functions/`, `Arrays/`, `Multidimensional-Arrays/`, `Passing-Arrays-to-Functions/`, `Searching-Arrays/`, `Sorting-Arrays/`
+- Objects, Events & DOM: `JavaScript-Objects/`, `Boolean-Object/`, `Date-Object/`, `Math-Object/`, `Number-Object/`, `String-Object/`, `JavaScript-Events/`, `Form-Handling/`, `DOM-Methods/`
 
 ## How to Run
 
 1. Clone or download the repository.
-2. Open the required topic folder (`HTML/`, `CSS/`, or `JavaScript/`).
-3. Open any `.html` file in a web browser (keep `profile-card.css` alongside `profile-card.html`).
-4. Inspect or run standalone JavaScript files such as `JavaScript/Arrays/student-marks.js`.
+2. Open the required topic folder under `HTML/`, `CSS/`, or `JavaScript/`.
+3. Open any `.html` file in a web browser (keep paired `.css`, `.js`, or image assets in the same folder).
+4. Inspect or run standalone `.js` files directly where applicable.
