@@ -6,7 +6,7 @@ A structured Diploma CSE frontend practice repository organized across existing 
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-**Contents:** [Languages](#languages) · [Topics & Subtopics](#topics--subtopics) · [How to Run](#how-to-run)
+**Contents:** [Languages](#languages) · [Topics & Subtopics](#topics--subtopics) · [How to Run](#how-to-run) · [Sample Output](#sample-output)
 
 ## Languages
 
@@ -39,3 +39,9 @@ A structured Diploma CSE frontend practice repository organized across existing 
 2. Open the required topic folder under `HTML/`, `CSS/`, or `JavaScript/`.
 3. Open any `.html` file in a web browser (keep paired `.css`, `.js`, or image assets in the same folder).
 4. Inspect or run standalone `.js` files directly where applicable.
+
+## Sample Output
+
+- **HTML & CSS pages** render semantic forms, tables, lists, borders, and card layouts directly in any web browser.
+- **Browser JavaScript demos** validate form fields and display calculation results inside DOM result sections.
+- **Standalone `.js` scripts** print average marks, sorted arrays, and formatted object summaries in the console.
